@@ -1,6 +1,6 @@
 ## Get your vacination and lets end corona!
 
-[Check the app here](https://quarantine.hschaletzky.com/)
+[Check the app here](https://quarantine.tzky.dev/)
 
 A shopping list for quarantine 🦠
 
