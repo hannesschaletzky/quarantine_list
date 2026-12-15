@@ -197,6 +197,15 @@ const Home: NextPage = () => {
           <Image src="/github.png" alt="GitHub" width={25} height={25} />
         </a>
       </div>
+      {/* Impressum und Datenschutz liegen auf tzky.dev und gelten für alle Projekte dort */}
+      <nav aria-label="Legal" className="flex gap-4 mt-2 text-xs opacity-70">
+        <a href="https://tzky.dev/impressum" className="hover:underline">
+          Impressum
+        </a>
+        <a href="https://tzky.dev/datenschutz" className="hover:underline">
+          Datenschutz
+        </a>
+      </nav>
       <br />
     </div>
   );
