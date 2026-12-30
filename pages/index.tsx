@@ -190,7 +190,7 @@ const Home: NextPage = () => {
           </a>
         </div>
         <a
-          href="https://github.com/hannesschaletzky/quarantine_list"
+          href="https://github.com/tzky-dev/quarantine_list"
           target="_blank"
           rel="noopener noreferrer"
         >

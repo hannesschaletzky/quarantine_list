@@ -10,9 +10,9 @@ PS: This app was made 4 fun during my corona quarantine. But for the most, I wan
 
 ![photo-1585222515068-7201a72c4181-min](https://user-images.githubusercontent.com/29574225/154170482-60f93b1b-624d-44b8-b013-d5496ae9eb33.jpg)
 
-![0](https://github.com/hannesschaletzky/quarantine_list/assets/29574225/7666b276-23bb-4992-8000-84b708ed649a)
+![0](https://github.com/tzky-dev/quarantine_list/assets/29574225/7666b276-23bb-4992-8000-84b708ed649a)
 
-![1](https://github.com/hannesschaletzky/quarantine_list/assets/29574225/9d4aceb7-f26b-4058-9a05-a3e1f3d11a83)
+![1](https://github.com/tzky-dev/quarantine_list/assets/29574225/9d4aceb7-f26b-4058-9a05-a3e1f3d11a83)
 
 
 
